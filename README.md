@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2a44,100:7c3aed&height=220&section=header&text=Sumit%20Makrubiya&fontSize=54&fontColor=e6edf3&fontAlignY=38&desc=Python%20%26%20AI%20Developer%20%E2%80%A2%20Backend%20%E2%80%A2%20Computer%20Vision&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="header"/>
+<img src="assets/banner.svg" width="100%" alt="Sumit Makrubiya, Python and AI Developer"/>
 
 <div align="center">
 
@@ -161,4 +161,4 @@ class PythonAIDeveloper:
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1f2a44,100:0d1117&height=120&section=footer" width="100%" alt="footer"/>
+<img src="assets/footer.svg" width="100%" alt="footer"/>
