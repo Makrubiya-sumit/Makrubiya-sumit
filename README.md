@@ -1,16 +1,14 @@
-<img src="assets/banner.svg" width="100%" alt="Sumit Makrubiya, Python and AI Developer"/>
+<img src="banner.svg" width="100%" alt="Sumit Makrubiya, Python and AI Developer"/>
 
 <div align="center">
 
-<a href="https://github.com/Makrubiya-sumit">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Python+%26+AI+Developer;Building+AI-powered+HR+chatbots;Django+%7C+Flask+%7C+FastAPI;Computer+Vision+with+OpenCV+%26+MediaPipe;Open+to+full-time+Python+%26+AI+roles" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Python+%26+AI+Developer;Building+AI-powered+HR+chatbots;Django+%7C+Flask+%7C+FastAPI;Computer+Vision+with+OpenCV+%26+MediaPipe;Open+to+full-time+Python+%26+AI+roles" alt="Typing SVG" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Makrubiya-sumit&label=Profile%20views&color=7c3aed&style=for-the-badge&labelColor=0d1117" alt="views"/>
-<img src="https://img.shields.io/github/followers/Makrubiya-sumit?label=Followers&style=for-the-badge&color=58a6ff&labelColor=0d1117" alt="followers"/>
-<img src="https://img.shields.io/badge/Open%20to%20Work-Python%20%26%20AI%20Roles-a78bfa?style=for-the-badge&labelColor=0d1117" alt="open to work"/>
+<img src="https://komarev.com/ghpvc/?username=Makrubiya-sumit&label=Profile%20views&color=7c3aed&style=for-the-badge&labelColor=000000" alt="views"/>
+<img src="https://img.shields.io/github/followers/Makrubiya-sumit?label=Followers&style=for-the-badge&color=58a6ff&labelColor=000000" alt="followers"/>
+<img src="https://img.shields.io/badge/Open%20to%20Work-Python%20%26%20AI%20Roles-a78bfa?style=for-the-badge&labelColor=000000" alt="open to work"/>
 
 </div>
 
@@ -56,11 +54,25 @@ class PythonAIDeveloper:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,flask,fastapi,js,html,css&theme=dark" alt="languages and frameworks"/>
+<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/>
+<img src="https://img.shields.io/badge/Django-000000?style=for-the-badge&logo=django&logoColor=44B78B" alt="Django"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+<img src="https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3"/>
 <br/>
-<img src="https://skillicons.dev/icons?i=postgres,sqlite,opencv,tensorflow,sklearn,numpy,pandas&theme=dark" alt="data and AI"/>
+<img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=44A3DB" alt="SQLite"/>
+<img src="https://img.shields.io/badge/OpenCV-000000?style=for-the-badge&logo=opencv&logoColor=5C3EE8" alt="OpenCV"/>
+<img src="https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow"/>
+<img src="https://img.shields.io/badge/scikit--learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn"/>
+<img src="https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
 <br/>
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark" alt="tools"/>
+<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux"/>
 
 </div>
 
@@ -78,27 +90,35 @@ class PythonAIDeveloper:
 
 <table>
   <tr>
-    <td width="50%">
-      <a href="https://github.com/Makrubiya-sumit/INTERVIEWMATE">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Makrubiya-sumit&repo=INTERVIEWMATE&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa" alt="InterviewMate"/>
-      </a>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Makrubiya-sumit/INTERVIEWMATE">INTERVIEWMATE</a></h3>
+      Interview and resume analyzer with HR, Technical, Aptitude and Behavioral practice, Groq API questions and weak-area detection.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/>
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
+      <img src="https://img.shields.io/badge/SQLite-000000?style=flat-square&logo=sqlite&logoColor=44A3DB" alt="SQLite"/>
     </td>
-    <td width="50%">
-      <a href="https://github.com/Makrubiya-sumit/sumit-makrubiya-portfolio">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Makrubiya-sumit&repo=sumit-makrubiya-portfolio&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa" alt="Portfolio"/>
-      </a>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Makrubiya-sumit/sumit-makrubiya-portfolio">sumit-makrubiya-portfolio</a></h3>
+      Responsive personal portfolio with project filtering, experience, skills and contact sections.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5"/>
+      <img src="https://img.shields.io/badge/Tailwind-000000?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS"/>
+      <img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <a href="https://github.com/Makrubiya-sumit/student-grade-tracker">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Makrubiya-sumit&repo=student-grade-tracker&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa" alt="Student Grade Tracker"/>
-      </a>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Makrubiya-sumit/student-grade-tracker">student-grade-tracker</a></h3>
+      Student grade tracker application.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java"/>
     </td>
-    <td width="50%">
-      <a href="https://github.com/Makrubiya-sumit/tripsplitter">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Makrubiya-sumit&repo=tripsplitter&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa" alt="TripSplitter"/>
-      </a>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Makrubiya-sumit/tripsplitter">tripsplitter</a></h3>
+      Trip expense splitting project.
+      <br/><br/>
+      <img src="https://img.shields.io/github/languages/top/Makrubiya-sumit/tripsplitter?style=flat-square&labelColor=000000" alt="Top language"/>
     </td>
   </tr>
 </table>
@@ -125,22 +145,13 @@ class PythonAIDeveloper:
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Makrubiya-sumit&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=58a6ff&text_color=c9d1d9&ring_color=a78bfa" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Makrubiya-sumit&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="top languages"/>
+<img src="https://img.shields.io/github/stars/Makrubiya-sumit?style=for-the-badge&label=Stars&color=a78bfa&labelColor=000000" alt="stars"/>
+<img src="https://img.shields.io/github/followers/Makrubiya-sumit?style=for-the-badge&label=Followers&color=58a6ff&labelColor=000000" alt="followers"/>
+<img src="https://img.shields.io/github/last-commit/Makrubiya-sumit/sumit-makrubiya-portfolio?style=for-the-badge&label=Last%20commit&color=7c3aed&labelColor=000000" alt="last commit"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Makrubiya-sumit&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=f78166&currStreakLabel=58a6ff" alt="streak"/>
-
-</div>
-
-<br/>
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Makrubiya-sumit&bg_color=0d1117&color=a78bfa&line=7c3aed&point=ffffff&area=true&area_color=7c3aed&hide_border=true" alt="activity graph"/>
+<img src="https://streak-stats.demolab.com?user=Makrubiya-sumit&theme=dark&hide_border=true&background=000000&ring=a78bfa&fire=f78166&currStreakLabel=58a6ff&sideLabels=a78bfa&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="streak"/>
 
 </div>
 
@@ -150,10 +161,10 @@ class PythonAIDeveloper:
 
 <div align="center">
 
-<a href="https://linkedin.com/in/sumit-makrubiya"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn"/></a>
-<a href="mailto:prajapatisumit21543@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=a78bfa" alt="Email"/></a>
-<a href="https://github.com/Makrubiya-sumit/sumit-makrubiya-portfolio"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://github.com/Makrubiya-sumit"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://linkedin.com/in/sumit-makrubiya"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn"/></a>
+<a href="mailto:prajapatisumit21543@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=a78bfa" alt="Email"/></a>
+<a href="https://github.com/Makrubiya-sumit/sumit-makrubiya-portfolio"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://github.com/Makrubiya-sumit"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
 <br/><br/>
 
@@ -161,4 +172,4 @@ class PythonAIDeveloper:
 
 </div>
 
-<img src="assets/footer.svg" width="100%" alt="footer"/>
+<img src="footer.svg" width="100%" alt="footer"/>
